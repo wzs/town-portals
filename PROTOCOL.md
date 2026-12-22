@@ -20,7 +20,8 @@ Example: `https://warsaw.pawelwrzosek.com/?portal=1&from=https%3A%2F%2Fexample.t
 2. Go **straight into the world**. Skip the title screen, main menu, character setup and
    intro, and use default settings. If the browser needs a click (sound, pointer lock), one
    "Enter" button is enough. A title page on the way must pass the parameters on.
-   Then place the player in front of your portal, facing away from it, and fade in from white.
+   Then place the player in front of your portal, facing away from it, and fade in from white
+   (see [Fade](#fade)).
 3. Point your portal back at `from` for this visit. Use `resolveArrival(arrival, towns)`,
    where `towns` is your copy of [portals.json](portals.json), whole or its `portals` array:
 
@@ -58,6 +59,36 @@ game. The player sees the host name and chooses. If that risk is too high for yo
 open the way back only when `listed` is true.
 
 `src/protocol.js` does this: `travelUrl()`, `readArrival()`, `resolveArrival()`, `safeUrl()`.
+
+## Fade
+
+A trip is white on both sides: the game you leave fades to white, and the game you enter comes
+out of it.
+
+- Start white. Begin the fade when the world is on screen, not behind a loading screen.
+- Take about one second, ease out.
+- After the browser's Back button, clear the white of the departure (`pageshow`).
+
+## Your picture
+
+Other towns show your world in their portal. Serve the picture yourself:
+
+- Address: `portal.jpg` next to your game, so `https://your.world/play/` serves
+  `https://your.world/play/portal.jpg`.
+- Content: **the view a player sees when stepping out of your portal**: from the arrival spot,
+  at eye height, looking away from the portal. No interface, no text.
+- Square JPEG, 1080 × 1080 px, under 300 KB. Keep the subject near the middle: the screen
+  is a circle.
+- Header `Access-Control-Allow-Origin: *`, so that another game can use it as a texture.
+- Only a picture that you have the right to share.
+
+A game that shows the picture:
+
+- loads it only for towns in its list, from the listed address, never from `from`;
+- keeps its own copy (`image` in the list) and shows it if the live one does not load or is
+  not square.
+
+An entry in the list can give another address for the live picture in `picture`.
 
 ## Finding towns
 

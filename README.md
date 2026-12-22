@@ -131,11 +131,14 @@ player always presses a key to travel. See [PROTOCOL.md](PROTOCOL.md) for the ru
 | Place | Address | Made by |
 |---|---|---|
 | Warsaw | <https://warsaw.pawelwrzosek.com> | [@wzs](https://x.com/wzs) |
+| Vienna | <https://vienna.homemade.dev> | [@tunctn_](https://x.com/tunctn_/status/2135291554201735374) |
 
 To add yours, open a pull request with:
 
 1. a row in this table
-2. a square picture in `assets/` that you have the right to share
+2. a square picture in `assets/` that you have the right to share: the view a player sees when
+   stepping out of your portal (also serve it as `portal.jpg`, see
+   [Your picture](PROTOCOL.md#your-picture))
 3. an entry in [portals.json](portals.json):
 
 ```json
