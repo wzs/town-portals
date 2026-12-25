@@ -5,4 +5,5 @@
   Resized; `stone-data.jpg` packs height in red and roughness in green.
 - `assets/warsaw.jpg`: screenshot of the Warsaw walk, shared so that portals can show Warsaw.
 - `assets/vienna.jpg`: screenshot of the Vienna walk, shared so that portals can show Vienna.
+- `assets/zaporizhzhia.jpg`: screenshot of the Zaporizhzhia game, shared so that portals can show Zaporizhzhia.
 - `assets/readme.jpg`: the portal in the Warsaw walk.
