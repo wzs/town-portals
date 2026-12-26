@@ -33,6 +33,29 @@ Example: `https://warsaw.pawelwrzosek.com/?portal=1&from=https%3A%2F%2Fexample.t
 So a new town gets a way back with no change on your side. Add it to your list when you
 want its name and picture.
 
+## Sharing your portal picture
+
+Serve a square `portal.jpg` at your game's base address. Send this response header
+on the image so another town can use it as a WebGL texture:
+
+```http
+Access-Control-Allow-Origin: *
+```
+
+For Cloudflare static assets, add this to `public/_headers`:
+
+```text
+/portal.jpg
+  Access-Control-Allow-Origin: *
+```
+
+For a game under a path, use that public path instead. Configure other hosts
+with the equivalent response header. Test the deployed image from another origin;
+local development servers may not apply the production headers. An image without
+CORS permission cannot be used as a WebGL texture. A town should keep a local
+picture or a mirror fallback when the image cannot load. Only share pictures you
+have permission to use.
+
 ## Fixed and dynamic portals
 
 A game can have more than one portal.
