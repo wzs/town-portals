@@ -14,6 +14,13 @@
       "url": "https://vienna.homemade.dev",
       "creator": "https://x.com/tunctn_",
       "image": "assets/vienna.jpg"
+    },
+    {
+      "id": "zaporizhzhia",
+      "name": "Zaporizhzhia",
+      "url": "https://www.vltansky.com/zp/",
+      "creator": "https://x.com/vltansky",
+      "image": "assets/zaporizhzhia.jpg"
     }
   ]
 }

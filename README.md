@@ -132,6 +132,7 @@ player always presses a key to travel. See [PROTOCOL.md](PROTOCOL.md) for the ru
 |---|---|---|
 | Warsaw | <https://warsaw.pawelwrzosek.com> | [@wzs](https://x.com/wzs) |
 | Vienna | <https://vienna.homemade.dev> | [@tunctn_](https://x.com/tunctn_) |
+| Zaporizhzhia | <https://www.vltansky.com/zp/> | [@vltansky](https://x.com/vltansky) |
 
 To add yours, open a pull request with:
 
